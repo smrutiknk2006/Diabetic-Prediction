@@ -76,6 +76,6 @@ Support Vector Machine achieved the highest accuracy of **77.27%** on the test d
 
 ## 👨‍💻 Author
 
-**Ayush Kumar**
+**Smruti prajna Nayak**
 
 B.Tech CSE Student
